@@ -31,6 +31,10 @@ dl div:last-child, dl div:last-child dd { color: var(--yellow); }
 .faq h3 { margin-top: 32px; font-size: 21px; }
 .faq p { margin-top: 6px; }
 .end { padding-block: 40px 96px; }
+form { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; scroll-margin-top: 45vh; }
+form .button { margin: 0; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+form input { flex: 1 1 240px; max-width: 420px; min-width: 0; padding: 14px 22px; border: 2px solid #5d6b82; border-radius: 999px; background: var(--raised); color: #fff; font: inherit; }
+form .trap { position: absolute; left: -9999px; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; padding-block: 28px 56px; border-top: 1px solid #ffffff1a; font-size: 16px; color: var(--muted); }
 nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 nav a { padding-block: 8px; text-decoration: none; }
