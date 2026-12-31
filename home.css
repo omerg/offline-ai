@@ -23,6 +23,7 @@ dl div:last-child, dl div:last-child dd { color: var(--yellow); }
 .feature { padding-block: 72px; border-top: 1px solid #ffffff1a; }
 .feature .phone { overflow: hidden; border-radius: 32px; }
 .feature .phone img { height: 460px; object-fit: cover; border-radius: 25px; }
+.film video { display: block; width: 100%; height: auto; border-radius: 25px; }
 .feature:nth-of-type(odd) { grid-template-columns: 340px 1fr; }
 .feature:nth-of-type(odd) .phone { order: -1; }
 .privacy { margin-block: 24px 96px; padding: 56px; border-radius: 36px; background: var(--yellow); color: var(--navy); }
