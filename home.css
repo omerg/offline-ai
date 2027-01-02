@@ -12,7 +12,10 @@ p { color: var(--muted); margin-top: 18px; max-width: 34em; text-wrap: pretty; }
 .button { display: inline-block; margin-top: 30px; padding: 15px 28px; border-radius: 999px; background: var(--yellow); color: var(--navy); font-weight: 700; text-decoration: none; }
 .soon { background: none; color: var(--yellow); box-shadow: inset 0 0 0 2px var(--yellow); }
 .hero, .feature { display: grid; grid-template-columns: 1fr 340px; gap: 40px 72px; align-items: center; }
-.hero { padding-block: 32px 96px; }
+.hero { padding-block: 32px 96px; grid-template-rows: auto 1fr; row-gap: 0; }
+.hero h1 { align-self: end; }
+.film { grid-area: 1 / 2 / 3; text-align: center; }
+.sound { margin-top: 18px; padding: 12px 24px; border: 2px solid #5d6b82; border-radius: 999px; background: none; color: #fff; font: inherit; font-weight: 650; cursor: pointer; }
 dl { margin-top: 40px; max-width: 420px; padding: 4px 24px; border-radius: 24px; background: var(--raised); }
 dl div { display: flex; justify-content: space-between; padding: 14px 0; font-weight: 600; }
 dl div + div { border-top: 1px solid #ffffff1f; }
@@ -23,7 +26,7 @@ dl div:last-child, dl div:last-child dd { color: var(--yellow); }
 .feature { padding-block: 72px; border-top: 1px solid #ffffff1a; }
 .feature .phone { overflow: hidden; border-radius: 32px; }
 .feature .phone img { height: 460px; object-fit: cover; border-radius: 25px; }
-.film video { display: block; width: 100%; height: auto; border-radius: 25px; }
+.film video { display: block; width: 100%; height: auto; border-radius: 46px; }
 .feature:nth-of-type(odd) { grid-template-columns: 340px 1fr; }
 .feature:nth-of-type(odd) .phone { order: -1; }
 .privacy { margin-block: 24px 96px; padding: 56px; border-radius: 36px; background: var(--yellow); color: var(--navy); }
@@ -44,7 +47,9 @@ nav a:hover { text-decoration: underline; }
 @media (max-width: 800px) {
   .hero, .feature, .feature:nth-of-type(odd) { grid-template-columns: 1fr; }
   .feature .phone, .feature:nth-of-type(odd) .phone { order: 1; }
-  .hero { padding-block: 16px 64px; }
+  .hero { padding-block: 8px 64px; }
+  .film { grid-area: auto; margin-top: 28px; }
+  .film .phone { max-width: 290px; }
   .feature { padding-block: 56px; }
   .privacy { padding: 36px 28px; }
 }
